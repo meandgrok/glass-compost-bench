@@ -1,0 +1,18 @@
+{
+  "title": "THE GLASS COMPOST",
+  "sku": "elle.gls",
+  "id": "elle.gls",
+  "profile": "desk",
+  "width": 1280,
+  "height": 800,
+  "debug": false,
+  "port": 43182,
+  "spawn": [
+    "python",
+    "prod\\bench_sys\\server.py"
+  ],
+  "description": "Hand-cut branches on the chat mountain. Data lives in the local data/ folder.",
+  "producer_id": "elle",
+  "producer": "ELLE",
+  "producer_chip": "elle"
+}

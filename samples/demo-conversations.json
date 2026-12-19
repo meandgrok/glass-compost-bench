@@ -1,0 +1,188 @@
+{
+  "conversations": [
+    {
+      "conversation_id": "demo-0001",
+      "title": "Sourdough starter questions",
+      "create_time": 1767225600,
+      "mapping": {
+        "a": {
+          "message": {
+            "author": {
+              "role": "system"
+            },
+            "content": {
+              "parts": [
+                ""
+              ]
+            },
+            "create_time": 1767225600
+          }
+        },
+        "b": {
+          "message": {
+            "author": {
+              "role": "user"
+            },
+            "content": {
+              "parts": [
+                "My sourdough starter smells like nail polish. Is it dead?"
+              ]
+            },
+            "create_time": 1767225601
+          }
+        },
+        "c": {
+          "message": {
+            "author": {
+              "role": "assistant"
+            },
+            "content": {
+              "parts": [
+                "Probably not. That sharp smell usually means it is hungry.\n\nFeed it twice a day for a few days, with equal weights of flour and water, and see if it starts to rise and smell pleasantly tangy."
+              ]
+            },
+            "create_time": 1767225660
+          }
+        },
+        "d": {
+          "message": {
+            "author": {
+              "role": "user"
+            },
+            "content": {
+              "parts": [
+                "How much should I keep when I feed it?"
+              ]
+            },
+            "create_time": 1767225700
+          }
+        },
+        "e": {
+          "message": {
+            "author": {
+              "role": "assistant"
+            },
+            "content": {
+              "parts": [
+                "Keep about a spoonful, then add 50 g flour and 50 g water. Less starter and more fresh flour keeps it happier between feeds."
+              ]
+            },
+            "create_time": 1767225760
+          }
+        }
+      }
+    },
+    {
+      "conversation_id": "demo-0002",
+      "title": "Planning a small balcony garden",
+      "create_time": 1767830400,
+      "mapping": {
+        "a": {
+          "message": {
+            "author": {
+              "role": "user"
+            },
+            "content": {
+              "parts": [
+                "I have a small balcony that gets morning sun. What can I grow there?"
+              ]
+            },
+            "create_time": 1767830401
+          }
+        },
+        "b": {
+          "message": {
+            "author": {
+              "role": "assistant"
+            },
+            "content": {
+              "parts": [
+                "Morning sun suits herbs like mint, chives and parsley, and salad leaves such as lettuce and rocket.\n\nStrawberries also do well in hanging pots if the balcony gets a few hours of light."
+              ]
+            },
+            "create_time": 1767830460
+          }
+        },
+        "c": {
+          "message": {
+            "author": {
+              "role": "user"
+            },
+            "content": {
+              "parts": [
+                "The railing is narrow. Any tips for pots?"
+              ]
+            },
+            "create_time": 1767830500
+          }
+        },
+        "d": {
+          "message": {
+            "author": {
+              "role": "assistant"
+            },
+            "content": {
+              "parts": [
+                "Use railing planters that hook over the rail, and put heavier pots on the floor against the wall. Check how much weight the balcony can hold before adding lots of wet soil."
+              ]
+            },
+            "create_time": 1767830560
+          }
+        },
+        "e": {
+          "message": {
+            "author": {
+              "role": "user"
+            },
+            "content": {
+              "parts": [
+                "Thanks, I will start with herbs."
+              ]
+            },
+            "create_time": 1767830600
+          }
+        },
+        "f": {
+          "message": {
+            "author": {
+              "role": "assistant"
+            },
+            "content": {
+              "parts": [
+                "Good plan. Herbs are forgiving, and you will see results quickly."
+              ]
+            },
+            "create_time": 1767830620
+          }
+        }
+      }
+    },
+    {
+      "conversation_id": "demo-0003",
+      "title": "Fixing a squeaky bike chain",
+      "create_time": 1768521600,
+      "messages": [
+        {
+          "role": "user",
+          "text": "My bike chain squeaks every time I pedal. What should I do?",
+          "create_time": 1768521601
+        },
+        {
+          "role": "assistant",
+          "text": "Wipe the chain with a dry rag, then add a drop of bike chain lube to each link while turning the pedals backwards. Wipe off the extra lube so it does not collect grit.",
+          "create_time": 1768521660
+        },
+        {
+          "role": "user",
+          "text": "Can I use cooking oil?",
+          "create_time": 1768521700
+        },
+        {
+          "role": "assistant",
+          "text": "It works for a short ride, but it attracts dirt and gums up quickly. A proper chain lube lasts longer.",
+          "create_time": 1768521760
+        }
+      ]
+    }
+  ]
+}
