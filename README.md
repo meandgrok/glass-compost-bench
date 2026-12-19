@@ -8,6 +8,10 @@
 
 A local workbench for reading, cutting, searching, and faxing your own AI chat logs, by Dani and Grok · ALICE_BOX ([alicebox.io](https://alicebox.io), [dani@alicebox.io](mailto:dani@alicebox.io)), shared as part of [me & grok](https://github.com/meandgrok).
 
+![Glass Compost with the three demo logs and the balcony garden log open in the reader](screenshot.png)
+
+![FIND searching all demo logs for "balcony"](screenshot-2.png)
+
 Glass Compost is a cut room for a pile of chat logs. Each conversation is a
 **log**. You place cuts on a log to split it into **trunks**. Each message is a
 **branch** with a stable cite such as `OT-001.T02.B014`, and a long message can be
